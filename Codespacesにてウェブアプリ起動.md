@@ -1,5 +1,5 @@
 <ターミナルにてdocker起動>
-docker-compose up -d　
+docker-compose up -d
 
 <ポートにてブラウザ起動>
 3000と4000のポートにカーソルを合わせて、『ブラウザを開く』をクリックする。
